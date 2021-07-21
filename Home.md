@@ -1,7 +1,8 @@
 Welcome to the hello-world wiki!
 
-#T his is a test
+# This is a test
 ## Another heading
+### 3rd level
 
 [a hyperlink](https://google.com)
 
